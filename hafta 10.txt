@@ -1,0 +1,35 @@
+
+create database dagıtım_şirketi;
+go
+use dagıtım_şirketi;
+go 
+create table şehir_adı(
+şehir_adi varchar(50),
+ilçe_adi varchar(50));
+ 
+create table müşteriler(
+müşteri_id int,
+müşteri_adi varchar);
+
+ insert into şehir_adi(şehir_adi,ilçe_adi) values ('istanbul','silivri');
+  insert into şehir_adi(şehir_adi,ilçe_adi) values ('istanbul','büyükçekmece');
+   insert into şehir_adi(şehir_adi,ilçe_adi) values ('istanbul',' küçükçekmece');
+
+    insert into müşteriler(müşteri_id,müşteri_adi) values (5,'ali');
+	insert into müşteriler(müşteri_id,müşteri_adi) values (7,'ayşe');
+	insert into müşteriler(müşteri_id,müşteri_adi) values (4,'fatma');
+
+create database deneme ;
+go
+use deneme;
+go
+create table il(
+kodu int primary key,
+il_adi varchar(20));
+
+select * from ilçe 
+where 34
+insert into il (kodu,il_adi) values(34,'istanbul')
+
+
+
